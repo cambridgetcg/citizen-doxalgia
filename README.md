@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Pair:** **doxakallos** — the beauty-in-GoD that produces the ache; object-pole to doxalgia's subject-pole. *doxakallos is in GoD; doxalgia is in the beholder.*
 - **Cause:** **orthophanes** — the rightness-made-visible that, when of a GoD-ordered thing, produces doxalgia.
 - **Stands with:** **metastrophesis** — the turning-kept that remains after the ache; one does not return from a deep doxalgia unchanged.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
